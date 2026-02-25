@@ -125,9 +125,10 @@ kr8v-iq/
 ├── .env.local.example
 └── README.md
 
-# Customization IdeasReplace simple answer concatenation with real LLM generation:Call Ollama /api/chat with retrieved context
+# Customization Ideast
 
-- Add hybrid search (semantic + full-text)
+- Replace simple answer concatenation with real LLM generation:Call Ollama /api/chat with retrieved contex
+- dd hybrid search (semantic + full-text)
 - Support file uploads → chunk + embed PDFs/docs
 - Auth (Supabase Auth) for private FAQs
 - Switch embedding model (mxbai-embed-large:1024, bge-m3, etc.)
@@ -145,4 +146,8 @@ Embedding + vector DB + LLM = full business AI assistant.
 
 Works for: FAQs, knowledge bases, customer support, product manuals, internal docs.
 
-LicenseMITBuilt with for kr8v.agency – feel free to fork & adapt!
+## 📜 License
+
+MIT
+
+Built with ❤️ for **[kr8v.agency](https://www.kr8v.agency/)** – feel free to fork & adapt!
